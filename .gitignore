@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+tmp-build/
+
+# Generated indexes and editor files
+index.json
+.DS_Store
+.idea/
+.vscode/

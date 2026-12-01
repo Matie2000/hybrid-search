@@ -1,0 +1,340 @@
+[
+ {
+  "id": "e01",
+  "group": "exact-term",
+  "text": "ISO-27001",
+  "relevant": {
+   "pol-02": 2,
+   "proc-15": 1
+  }
+ },
+ {
+  "id": "e02",
+  "group": "exact-term",
+  "text": "INC-4821",
+  "relevant": {
+   "proc-04": 2
+  }
+ },
+ {
+  "id": "e03",
+  "group": "exact-term",
+  "text": "HAL-4031",
+  "relevant": {
+   "prod-08": 2
+  }
+ },
+ {
+  "id": "e04",
+  "group": "exact-term",
+  "text": "TES-1187",
+  "relevant": {
+   "prod-01": 2
+  }
+ },
+ {
+  "id": "e05",
+  "group": "exact-term",
+  "text": "PO-7734",
+  "relevant": {
+   "pol-15": 2
+  }
+ },
+ {
+  "id": "e06",
+  "group": "exact-term",
+  "text": "DR-2290",
+  "relevant": {
+   "pol-08": 2
+  }
+ },
+ {
+  "id": "e07",
+  "group": "exact-term",
+  "text": "Oldenwick",
+  "relevant": {
+   "pol-16": 1,
+   "proc-19": 1,
+   "faq-11": 1
+  }
+ },
+ {
+  "id": "e08",
+  "group": "exact-term",
+  "text": "Larkspur",
+  "relevant": {
+   "prod-09": 2,
+   "faq-20": 2
+  }
+ },
+ {
+  "id": "e09",
+  "group": "exact-term",
+  "text": "Heron",
+  "relevant": {
+   "proc-19": 2
+  }
+ },
+ {
+  "id": "e10",
+  "group": "exact-term",
+  "text": "VND-REG-12",
+  "relevant": {
+   "pol-13": 2
+  }
+ },
+ {
+  "id": "e11",
+  "group": "exact-term",
+  "text": "v2.3",
+  "relevant": {
+   "prod-01": 2
+  }
+ },
+ {
+  "id": "e12",
+  "group": "exact-term",
+  "text": "HAL-5002",
+  "relevant": {
+   "prod-08": 2
+  }
+ },
+ {
+  "id": "e13",
+  "group": "exact-term",
+  "text": "WCAG 2.2",
+  "relevant": {
+   "pol-14": 2
+  }
+ },
+ {
+  "id": "e14",
+  "group": "exact-term",
+  "text": "SAML 2.0",
+  "relevant": {
+   "prod-14": 2
+  }
+ },
+ {
+  "id": "t01",
+  "group": "misspelled-inflected",
+  "text": "secrts rotaton",
+  "relevant": {
+   "proc-07": 2
+  }
+ },
+ {
+  "id": "t02",
+  "group": "misspelled-inflected",
+  "text": "recuring shift templats",
+  "relevant": {
+   "prod-01": 2
+  }
+ },
+ {
+  "id": "t03",
+  "group": "misspelled-inflected",
+  "text": "cetificate renewel",
+  "relevant": {
+   "proc-08": 2,
+   "proc-04": 1
+  }
+ },
+ {
+  "id": "t04",
+  "group": "misspelled-inflected",
+  "text": "parentl leav",
+  "relevant": {
+   "pol-06": 2
+  }
+ },
+ {
+  "id": "t05",
+  "group": "misspelled-inflected",
+  "text": "deploying hotfixes",
+  "relevant": {
+   "proc-01": 2
+  }
+ },
+ {
+  "id": "t06",
+  "group": "misspelled-inflected",
+  "text": "expence reimbursments",
+  "relevant": {
+   "pol-04": 2,
+   "faq-05": 1
+  }
+ },
+ {
+  "id": "t07",
+  "group": "misspelled-inflected",
+  "text": "notifcations reminders",
+  "relevant": {
+   "prod-11": 2
+  }
+ },
+ {
+  "id": "t08",
+  "group": "misspelled-inflected",
+  "text": "multi-factr authenticaton",
+  "relevant": {
+   "pol-03": 2,
+   "faq-01": 1
+  }
+ },
+ {
+  "id": "t09",
+  "group": "misspelled-inflected",
+  "text": "reviewing pull requests",
+  "relevant": {
+   "proc-09": 2
+  }
+ },
+ {
+  "id": "t10",
+  "group": "misspelled-inflected",
+  "text": "employes onboardng",
+  "relevant": {
+   "pol-16": 2
+  }
+ },
+ {
+  "id": "t11",
+  "group": "misspelled-inflected",
+  "text": "sigle sign-on configration",
+  "relevant": {
+   "prod-14": 2,
+   "proc-10": 1
+  }
+ },
+ {
+  "id": "t12",
+  "group": "misspelled-inflected",
+  "text": "retenton of customr data",
+  "relevant": {
+   "pol-08": 2,
+   "proc-18": 1
+  }
+ },
+ {
+  "id": "t13",
+  "group": "misspelled-inflected",
+  "text": "tranlsations languges",
+  "relevant": {
+   "prod-17": 2,
+   "faq-17": 2
+  }
+ },
+ {
+  "id": "k01",
+  "group": "keyword",
+  "text": "how many days of annual leave",
+  "relevant": {
+   "pol-07": 2,
+   "faq-02": 2
+  }
+ },
+ {
+  "id": "k02",
+  "group": "keyword",
+  "text": "work from home equipment",
+  "relevant": {
+   "pol-01": 2
+  }
+ },
+ {
+  "id": "k03",
+  "group": "keyword",
+  "text": "what happens during an incident",
+  "relevant": {
+   "proc-03": 2,
+   "pol-19": 1
+  }
+ },
+ {
+  "id": "k04",
+  "group": "keyword",
+  "text": "how to roll back a deployment",
+  "relevant": {
+   "proc-02": 2
+  }
+ },
+ {
+  "id": "k05",
+  "group": "keyword",
+  "text": "travel booking rules",
+  "relevant": {
+   "pol-05": 2,
+   "pol-04": 1
+  }
+ },
+ {
+  "id": "k06",
+  "group": "keyword",
+  "text": "rate limit requests per minute",
+  "relevant": {
+   "prod-04": 2,
+   "faq-08": 2
+  }
+ },
+ {
+  "id": "k07",
+  "group": "keyword",
+  "text": "security training for new employees",
+  "relevant": {
+   "pol-16": 2,
+   "pol-02": 1
+  }
+ },
+ {
+  "id": "k08",
+  "group": "keyword",
+  "text": "on call stipend",
+  "relevant": {
+   "pol-20": 2,
+   "faq-12": 1
+  }
+ },
+ {
+  "id": "k09",
+  "group": "keyword",
+  "text": "restore database from snapshot",
+  "relevant": {
+   "proc-06": 2,
+   "proc-05": 1
+  }
+ },
+ {
+  "id": "k10",
+  "group": "keyword",
+  "text": "observability dashboards latency",
+  "relevant": {
+   "prod-18": 2
+  }
+ },
+ {
+  "id": "k11",
+  "group": "keyword",
+  "text": "learning budget conferences",
+  "relevant": {
+   "pol-18": 2
+  }
+ },
+ {
+  "id": "k12",
+  "group": "keyword",
+  "text": "migrate customer schedules to new storage",
+  "relevant": {
+   "prod-09": 2,
+   "faq-20": 2
+  }
+ },
+ {
+  "id": "k13",
+  "group": "keyword",
+  "text": "export employee records as JSON",
+  "relevant": {
+   "prod-15": 2
+  }
+ }
+]

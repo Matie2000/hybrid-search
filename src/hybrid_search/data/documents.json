@@ -1,0 +1,322 @@
+[
+ {
+  "id": "pol-01",
+  "text": "Employees may work remotely up to three days per week after completing their first ninety days. Remote workers must be reachable during core hours between 10:00 and 15:00 local time. Equipment for a home office is reimbursed up to 400 euros once every three years."
+ },
+ {
+  "id": "pol-02",
+  "text": "Brindlemoor maintains an information security management system certified against ISO-27001. All staff complete security awareness training every year, and policy exceptions require written approval from the security officer. Audit evidence is stored in the compliance folder."
+ },
+ {
+  "id": "pol-03",
+  "text": "Passwords must be at least fourteen characters long and are checked against a list of known breached passwords. Password managers are provided to all employees and sharing credentials in chat is forbidden. Multi-factor authentication is mandatory for every system that supports it."
+ },
+ {
+  "id": "pol-04",
+  "text": "Business expenses must be submitted within thirty days with a receipt attached. Meals while travelling are reimbursed up to 45 euros per day. Expenses above 500 euros need prior approval from a department head."
+ },
+ {
+  "id": "pol-05",
+  "text": "Flights must be booked at least fourteen days in advance through the approved travel portal. Economy class is the default for journeys under six hours. Hotel stays are capped at 160 euros per night in major cities."
+ },
+ {
+  "id": "pol-06",
+  "text": "Employees are entitled to sixteen weeks of paid parental leave regardless of gender. Leave may be taken in one block or split into two periods within the first year. Managers should plan coverage with the employee at least eight weeks before the expected start."
+ },
+ {
+  "id": "pol-07",
+  "text": "Full-time employees receive twenty-eight days of annual leave plus public holidays. Unused days up to five may be carried over into the next year until March 31. Leave requests are submitted in the people portal and approved by the line manager."
+ },
+ {
+  "id": "pol-08",
+  "text": "Customer data is retained for the duration of the contract and deleted within ninety days after termination. Backup copies expire after thirty-five days. Retention exceptions for legal holds are tracked under reference DR-2290."
+ },
+ {
+  "id": "pol-09",
+  "text": "All employees are expected to treat colleagues, customers and partners with respect. Harassment and discrimination are not tolerated and can be reported confidentially to the ethics hotline. Retaliation against someone who reports in good faith is a disciplinary matter."
+ },
+ {
+  "id": "pol-10",
+  "text": "Company laptops are for work purposes, with limited personal use allowed. Installing unapproved software requires a ticket to the IT desk. Lost or stolen devices must be reported within two hours."
+ },
+ {
+  "id": "pol-11",
+  "text": "Personal phones may access company email only after enrolling in the mobile device management profile. The profile can remotely wipe corporate data but never personal photos or messages. Tablets older than four years are not eligible."
+ },
+ {
+  "id": "pol-12",
+  "text": "Engineers may contribute to open source projects on work time when the contribution benefits a tool the company uses. Contributions need a quick licence check by the legal team. Never publish customer data or internal credentials in a public repository."
+ },
+ {
+  "id": "pol-13",
+  "text": "Every new vendor that handles customer data undergoes a security questionnaire before signing. Vendors rated high risk need a follow-up call with the security officer. Approved vendors are listed in the register under VND-REG-12."
+ },
+ {
+  "id": "pol-14",
+  "text": "Every customer-facing feature must meet WCAG 2.2 level AA before release. Designers include keyboard navigation and colour contrast checks in each design review. Accessibility regressions are treated as release-blocking bugs."
+ },
+ {
+  "id": "pol-15",
+  "text": "Purchases above 2,000 euros require three comparable quotes. The finance team issues a purchase order number in the format PO-NNNN, for example PO-7734 for the standing desk order. Invoices without a matching purchase order are returned to the vendor."
+ },
+ {
+  "id": "pol-16",
+  "text": "During onboarding, new hires receive a laptop, an access card and a buddy on their first day. The first week covers security training, a tour of the Oldenwick office and introductions to the product teams. Probation reviews take place at thirty, sixty and ninety days."
+ },
+ {
+  "id": "pol-17",
+  "text": "Performance reviews happen twice a year, in May and November. Each review combines self assessment, peer feedback and a manager summary. Salary changes are decided separately from the review conversation."
+ },
+ {
+  "id": "pol-18",
+  "text": "Each employee has a learning budget of 1,200 euros per year for courses, books and conferences. Conference travel follows the normal travel policy. Unused budget does not roll over."
+ },
+ {
+  "id": "pol-19",
+  "text": "Security incidents involving personal data must be reported to the data protection officer within twenty-four hours. The officer decides whether the regulator and affected customers need to be notified. Every incident gets a post-incident review within ten working days."
+ },
+ {
+  "id": "pol-20",
+  "text": "Engineers on the on-call rota receive a weekly stipend and a day off in lieu after any night-time page. The rota is published four weeks ahead in the scheduling tool. Swaps must be agreed between the two engineers and recorded."
+ },
+ {
+  "id": "prod-01",
+  "text": "Tessera v2.3 adds recurring shift templates and a bulk import for rotas. The calendar view now loads about forty percent faster on large teams. Known issue TES-1187 causes duplicate notifications when a shift is swapped twice."
+ },
+ {
+  "id": "prod-02",
+  "text": "Tessera v2.2 introduced availability preferences, letting employees mark the hours they cannot work. Managers see conflicts highlighted in red in the weekly view. The mobile apps gained offline support for viewing the current rota."
+ },
+ {
+  "id": "prod-03",
+  "text": "Tessera is billed per active employee per month, with a minimum of ten seats. The Business plan includes single sign-on and audit logs. Annual contracts receive a discount of fifteen percent."
+ },
+ {
+  "id": "prod-04",
+  "text": "The Tessera REST API uses bearer tokens and returns JSON. Rate limits are 600 requests per minute per organisation, and exceeding them returns status 429. Webhooks notify your system when shifts are created, changed or cancelled."
+ },
+ {
+  "id": "prod-05",
+  "text": "Kestrel is the internal deployment platform that builds containers and rolls them out to the production clusters. Each service has a manifest describing its resources, health checks and rollout strategy. Deployments are canary by default, shifting traffic in three steps."
+ },
+ {
+  "id": "prod-06",
+  "text": "Kestrel scales services on CPU use and request queue depth. Minimum replicas default to two so that a single node failure never causes an outage. Scaling events are logged and visible on the capacity dashboard."
+ },
+ {
+  "id": "prod-07",
+  "text": "Halyard is the API gateway in front of all public endpoints. It handles authentication, rate limiting and request logging. Configuration changes are reviewed and deployed through the gateway repository."
+ },
+ {
+  "id": "prod-08",
+  "text": "Halyard returns error code HAL-4031 when a token lacks the required scope and HAL-5002 when an upstream service times out. Clients should retry HAL-5002 with exponential backoff. HAL-4031 should never be retried because the request will fail again."
+ },
+ {
+  "id": "prod-09",
+  "text": "Project Larkspur migrates customer schedules from the legacy database to the new storage layer. The migration runs in batches of five thousand organisations during off-peak hours. Rollback is possible until the cutover date is confirmed."
+ },
+ {
+  "id": "prod-10",
+  "text": "Tessera search finds employees, shifts and locations as you type. Results are ranked by recent activity and tolerate small typing mistakes. Search covers archived rotas for twelve months."
+ },
+ {
+  "id": "prod-11",
+  "text": "Tessera sends shift reminders by push notification, email or text message. Employees choose their channel in profile settings. Quiet hours suppress reminders between 22:00 and 07:00."
+ },
+ {
+  "id": "prod-12",
+  "text": "The Tessera mobile app is available for iOS and Android and shows the personal rota, open shifts and swap requests. Biometric login is supported on devices that provide it. Version 5.4 of the app fixed a crash when opening shifts with long notes."
+ },
+ {
+  "id": "prod-13",
+  "text": "The reporting module exports worked hours, overtime and absence summaries as CSV or PDF. Reports can be scheduled to arrive by email every Monday. Payroll exports follow the format required by the payroll connector."
+ },
+ {
+  "id": "prod-14",
+  "text": "Single sign-on works with any SAML 2.0 identity provider. Accounts are created automatically on first login and removed when the identity provider deactivates the user. Setup instructions are in the admin console."
+ },
+ {
+  "id": "prod-15",
+  "text": "Customers can export all of their schedules and employee records as JSON through the admin console. The export is prepared in the background and a download link is emailed within an hour. Links expire after seven days."
+ },
+ {
+  "id": "prod-16",
+  "text": "The next quarter focuses on shift-swap approvals, a redesigned onboarding flow and regional holiday calendars. Integration with time-tracking tools is planned for later. Priorities are reviewed monthly by the product council."
+ },
+ {
+  "id": "prod-17",
+  "text": "Tessera is available in English, German, French, Spanish and Polish. Translations are managed in a shared glossary so that terms like roster and shift stay consistent. Right-to-left languages are not yet supported."
+ },
+ {
+  "id": "prod-18",
+  "text": "Services emit structured logs, metrics and traces to the central observability stack. Dashboards are provided for latency, error rate and saturation. Alerts page the on-call engineer only when a user-facing objective is at risk."
+ },
+ {
+  "id": "prod-19",
+  "text": "The staging environment mirrors production but uses anonymised sample data. Deployments to staging happen automatically after each merge to the main branch. Staging is reset every Sunday night."
+ },
+ {
+  "id": "prod-20",
+  "text": "Features are released behind flags that can be switched per organisation. Flags older than ninety days must be removed or justified in the weekly review. The flag service caches values for thirty seconds."
+ },
+ {
+  "id": "proc-01",
+  "text": "To ship a hotfix, branch from the release tag, apply the fix and open a pull request labelled hotfix. Two approvals are required even for urgent changes. After merging, trigger a Kestrel canary deployment and watch error rates for fifteen minutes."
+ },
+ {
+  "id": "proc-02",
+  "text": "If a deployment degrades error rates, roll back with the Kestrel rollback command, which restores the previous manifest. Announce the rollback in the incident channel and open a ticket describing the cause. Never edit production manifests by hand during a rollback."
+ },
+ {
+  "id": "proc-03",
+  "text": "When an incident is declared, the on-call engineer becomes incident commander and opens a dedicated channel. Status updates go to the status page every thirty minutes. After resolution a blameless post-incident review is scheduled."
+ },
+ {
+  "id": "proc-04",
+  "text": "Incident INC-4821 was an outage of the notification service lasting fifty minutes after a certificate expired. The certificate was missing from the renewal inventory. The fix added automatic expiry alerts thirty days before renewal."
+ },
+ {
+  "id": "proc-05",
+  "text": "Databases are backed up nightly and snapshots are verified by a weekly restore test. Restores to a point in time are possible for the last thirty-five days. Restore requests need approval from the data owner."
+ },
+ {
+  "id": "proc-06",
+  "text": "To restore a database from a backup, request approval, create a new instance from the chosen snapshot and replay logs up to the target time. Switch traffic only after the data owner has verified the result. Document the restore in the change log."
+ },
+ {
+  "id": "proc-07",
+  "text": "API keys and database credentials are rotated every ninety days using the secrets vault. Rotation jobs update dependent services without downtime. A compromised secret must be rotated immediately and reported as a security incident."
+ },
+ {
+  "id": "proc-08",
+  "text": "TLS certificates are issued automatically and renewed thirty days before expiry. The renewal inventory lists every certificate and its owner. If automatic renewal fails, the owner receives an alert and renews manually."
+ },
+ {
+  "id": "proc-09",
+  "text": "Every change needs one approving review from a teammate who did not write it. Reviewers check correctness, tests and readability before style. Large pull requests should be split into pieces that can be reviewed in under thirty minutes."
+ },
+ {
+  "id": "proc-10",
+  "text": "After signing, the customer success team creates the organisation, configures single sign-on and imports the first rota. A kickoff call walks administrators through roles and notification settings. Success is measured by the number of active employees after thirty days."
+ },
+ {
+  "id": "proc-11",
+  "text": "Support tickets are triaged within two working hours and assigned a priority from P1 to P4. P1 tickets page the on-call engineer. Resolved tickets are closed only after the customer confirms or after five days without reply."
+ },
+ {
+  "id": "proc-12",
+  "text": "Releases are cut every second Tuesday after the release candidate passes regression tests. The release manager writes the notes and tags the commit. Mobile releases additionally wait for app store review."
+ },
+ {
+  "id": "proc-13",
+  "text": "Access to production systems is requested through the access portal and approved by the system owner. Access is time-limited to ninety days and must be renewed. Shared accounts are not allowed."
+ },
+ {
+  "id": "proc-14",
+  "text": "When an employee leaves, accounts are disabled on the last day and devices are collected within a week. Managers transfer ownership of documents and open tickets. Exit interviews are optional and confidential."
+ },
+ {
+  "id": "proc-15",
+  "text": "Before the yearly ISO-27001 surveillance audit, teams review their access lists, risk register entries and training records. The compliance lead collects evidence and schedules interviews with the auditors. Open findings from the last audit must be closed or justified."
+ },
+ {
+  "id": "proc-16",
+  "text": "Load tests run against staging before any change that affects the request path. The target is twice the highest traffic observed in the last quarter. Results are attached to the release ticket."
+ },
+ {
+  "id": "proc-17",
+  "text": "Schema migrations must be backwards compatible with the previous application version. Large migrations run in batches to avoid locking tables. Every migration has a tested downgrade script."
+ },
+ {
+  "id": "proc-18",
+  "text": "When a customer asks for their data to be deleted, support opens a request and the data owner confirms the scope. Deletion runs within thirty days and a confirmation is sent. Backups expire on their regular schedule."
+ },
+ {
+  "id": "proc-19",
+  "text": "Meeting rooms at the Oldenwick office are booked in the calendar and released automatically after ten minutes of no-show. The large room Heron seats twenty people. Catering orders need two days notice."
+ },
+ {
+  "id": "proc-20",
+  "text": "Hardware requests go through the IT desk, which checks stock before ordering. Standard laptops arrive within five working days. Non-standard equipment follows the procurement policy and needs a purchase order."
+ },
+ {
+  "id": "faq-01",
+  "text": "Use the self-service reset page and confirm your identity with your authenticator app. If you lost your authenticator, contact the IT desk with a photo ID. New passwords must follow the password policy."
+ },
+ {
+  "id": "faq-02",
+  "text": "Full-time staff have twenty-eight days of holiday per year, shown in the people portal. Part-time staff receive a proportional amount. Days from a previous year expire on March 31."
+ },
+ {
+  "id": "faq-03",
+  "text": "Guest wifi credentials are posted at reception and rotate every month. Employees should use the staff network with their normal login. Never share the staff network login with visitors."
+ },
+ {
+  "id": "faq-04",
+  "text": "Personal laptops are not allowed to access production systems. Use a company laptop, or request a loan device from the IT desk. For email only, a personal phone with the management profile is acceptable."
+ },
+ {
+  "id": "faq-05",
+  "text": "Your line manager approves expenses up to 500 euros and a department head approves anything above that. Finance checks receipts afterwards. Questions about rejected claims go to the finance desk."
+ },
+ {
+  "id": "faq-06",
+  "text": "Open the shift in the app, choose swap and pick a colleague who is qualified for it. The colleague must accept and a manager confirms. Swaps close forty-eight hours before the shift starts."
+ },
+ {
+  "id": "faq-07",
+  "text": "Calendar sync can lag by up to ten minutes. Check that the feed link has not been regenerated, because old links stop working. If sync still fails, remove and re-add the feed."
+ },
+ {
+  "id": "faq-08",
+  "text": "Status 429 means your integration exceeded the rate limit of 600 requests per minute. Wait for the number of seconds in the Retry-After header and reduce polling in favour of webhooks. Contact support to discuss higher limits."
+ },
+ {
+  "id": "faq-09",
+  "text": "Email the security team or use the incident form, and include what you saw and when. Do not try to investigate by exploiting the issue yourself. Reports about personal data are escalated to the data protection officer."
+ },
+ {
+  "id": "faq-10",
+  "text": "Open a ticket with the IT desk naming the tool, the business reason and the cost. Software that handles customer data also needs a vendor security review. Licences are reviewed every year."
+ },
+ {
+  "id": "faq-11",
+  "text": "The Oldenwick office is open from 07:30 to 19:00 on working days. Access cards work outside these hours only with manager approval. The kitchen and the quiet room are on the second floor."
+ },
+ {
+  "id": "faq-12",
+  "text": "Engineers join the on-call rota after completing three months and the incident response workshop. You shadow an experienced engineer for one week first. Ask your team lead to add you to the schedule."
+ },
+ {
+  "id": "faq-13",
+  "text": "A canary rollout sends a small share of traffic to the new version first and widens only if error rates stay normal. A full rollout replaces every instance at once and is used only for configuration-only changes. Kestrel defaults to canary."
+ },
+ {
+  "id": "faq-14",
+  "text": "Application logs are kept for thirty days and audit logs for thirteen months. Metrics are kept at full resolution for fifteen days and downsampled afterwards. Logs containing personal data follow the data retention policy."
+ },
+ {
+  "id": "faq-15",
+  "text": "Working from abroad is allowed for up to twenty days per year with manager approval. Longer stays have tax and legal implications and need approval from the people team. Always use the company VPN when connecting from public networks."
+ },
+ {
+  "id": "faq-16",
+  "text": "Company phones are provided to engineers on the on-call rota and to customer-facing roles. Request one through the IT desk with your manager's approval. Personal use is permitted within reason."
+ },
+ {
+  "id": "faq-17",
+  "text": "Tessera currently supports English, German, French, Spanish and Polish in the web and mobile apps. Support articles are available in English and German only. Request additional languages through the product council."
+ },
+ {
+  "id": "faq-18",
+  "text": "Use the booking link in the customer portal to choose a slot with your customer success manager. Calls last thirty minutes and can be rescheduled up to a day before. Urgent issues should go through support instead."
+ },
+ {
+  "id": "faq-19",
+  "text": "Logos, colour palettes and slide templates are in the brand folder of the shared drive. Use the primary logo on light backgrounds only. Ask the marketing team before using the logo in partner materials."
+ },
+ {
+  "id": "faq-20",
+  "text": "Larkspur is the migration of customer schedules to the new storage layer. Customers do not need to take action and will see a banner before their cutover. Questions go to the migration channel."
+ }
+]
